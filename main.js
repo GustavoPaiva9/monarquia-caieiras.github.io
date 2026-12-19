@@ -28,18 +28,28 @@ document.querySelectorAll('.main-nav a').forEach((link) => {
   });
 });
 
-document.querySelector('.contact-form').addEventListener('submit', (event) => {
+const contactForm = document.querySelector('.contact-form');
+contactForm.addEventListener('submit', async (event) => {
   event.preventDefault();
   const form = event.currentTarget;
-  const feedback = document.querySelector('.form-feedback');
+  const feedback = form.querySelector('.form-feedback');
+  const button = form.querySelector('button[type="submit"]');
   const formData = new FormData(form);
-  const subject = `Contato pelo site - ${formData.get('name')}`;
-  const body = [
-    `Nome: ${formData.get('name')}`,
-    `E-mail: ${formData.get('email')}`,
-    '',
-    String(formData.get('message') || ''),
-  ].join('\n');
-  window.location.href = `mailto:circulomonarquicocaieiras@outlook.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-  feedback.textContent = 'Seu aplicativo de e-mail foi aberto para enviar a mensagem.';
+  feedback.textContent = 'Enviando...';
+  button.disabled = true;
+  try {
+    const response = await fetch('https://formsubmit.co/ajax/circulomonarquicocaieiras@outlook.com', {
+      method: 'POST',
+      body: formData,
+      headers: { Accept: 'application/json' },
+    });
+    const result = await response.json().catch(() => ({}));
+    if (!response.ok || result.success === 'false') throw new Error('send-failed');
+    feedback.textContent = 'Mensagem enviada com sucesso. Obrigado pelo contato.';
+    form.reset();
+  } catch {
+    feedback.textContent = 'Não foi possível enviar agora. Tente novamente ou use o Instagram.';
+  } finally {
+    button.disabled = false;
+  }
 });
