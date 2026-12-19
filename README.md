@@ -23,5 +23,6 @@ Este repositório reúne um site institucional em HTML, CSS e JavaScript, com vi
 ## Domínio personalizado
 Para utilização com domínio próprio, configure os registros conforme a documentação oficial do GitHub Pages e do provedor de DNS escolhido.
 
-## Autor
-Gustavo de Paiva Nascimento 
+## Autores
+
+Membros do Circulo Monárquico 
