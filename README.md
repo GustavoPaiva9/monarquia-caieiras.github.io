@@ -1,6 +1,4 @@
--- www.monarquiacaieiras.com.br--
-
-# Site Monarquia Caieiras
+# Site Circulo Monarquico Caieiras
 
 Portfolio digital premium do Circulo Monárquico Dom Luiz, com foco em divulgação cultural da entidade
 
