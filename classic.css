@@ -112,7 +112,7 @@ h1 em,h2 em{color:var(--red)}
 .circle-arrow{border-color:var(--gold);color:var(--ink)}
 .archive{background:#fff}
 .archive-photo:after{border-color:var(--gold)}
-.archive-photo img{object-position:center top}
+.archive-photo img{display:block;height:auto;object-fit:contain;object-position:center;width:100%}
 .contact{background:var(--ink);border-top:5px solid var(--gold)}
 .contact h2 em{color:var(--gold-pale)}
 .site-footer { display: flex; justify-content: space-between; align-items: center; padding: 38px 24px; }
@@ -155,7 +155,7 @@ img{max-width:100%;height:auto}.sr-only{clip:rect(0 0 0 0);clip-path:inset(50%);
   .section{padding:58px 24px}
   .timeline-heading,.branches-heading{gap:0}
   .timeline-heading>p,.branches-heading>p{font-size:16px}
-  .archive-photo{height:min(82vw,390px)}
+  .archive-photo{height:auto}
   .archive-photo span{font-size:9px;max-width:calc(100% - 28px)}
   .contact{padding:62px 24px}
   .contact-form input,.contact-form textarea{font-size:16px}
