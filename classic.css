@@ -112,7 +112,7 @@ h1 em,h2 em{color:var(--red)}
 .circle-arrow{border-color:var(--gold);color:var(--ink)}
 .archive{background:#fff}
 .archive-photo:after{border-color:var(--gold)}
-.archive-photo img{object-position:center 5%}
+.archive-photo img{object-position:center top}
 .contact{background:var(--ink);border-top:5px solid var(--gold)}
 .contact h2 em{color:var(--gold-pale)}
 .site-footer { display: flex; justify-content: space-between; align-items: center; padding: 38px 24px; }
