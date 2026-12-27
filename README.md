@@ -11,7 +11,6 @@ Este repositório reúne um site institucional em HTML, CSS e JavaScript, com vi
 - `index.html` — conteúdo principal do portfólio
 - `style.css` — identidade visual, layout e responsividade
 - `script.js` — interações do menu mobile
-- `CNAME` — configuração do domínio personalizado
 
 ## Publicação no GitHub Pages
 1. Acesse o repositório no GitHub.
