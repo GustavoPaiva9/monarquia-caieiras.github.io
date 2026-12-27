@@ -8,7 +8,7 @@ body{background:var(--paper);color:var(--ink)}
 .site-header{background:#fff;box-shadow:0 1px 0 rgba(23,76,58,.14);padding:18px clamp(22px,7vw,110px)}
 .site-header:after{background:var(--gold);bottom:0;content:'';height:3px;left:clamp(22px,7vw,110px);position:absolute;right:clamp(22px,7vw,110px)}
 .brand-mark{align-items:center;border:0;color:#fff;display:flex;flex-direction:column;font-size:8px;height:58px;justify-content:flex-start;overflow:hidden;position:relative;width:58px}
-.brand-mark img{height:100%;mix-blend-mode:normal;object-fit:cover;position:absolute;inset:0;width:100%;z-index:4}
+.brand-mark img{background:#fff;height:100%;mix-blend-mode:normal;object-fit:contain;object-position:center;position:absolute;inset:0;width:100%;z-index:4}
 .brand-fallback{align-items:center;display:flex;flex-direction:column;height:100%;justify-content:flex-start;width:100%}
 .brand-mark:after{background:var(--gold);border:0;clip-path:polygon(50% 0,92% 20%,82% 77%,50% 100%,18% 77%,8% 20%);content:'';inset:9px 2px 0;position:absolute;z-index:0}
 .brand-crown{color:var(--gold);font-size:9px;font-weight:700;letter-spacing:-.2em;line-height:1;position:relative;z-index:2}
@@ -119,8 +119,9 @@ h1 em,h2 em{color:var(--red)}
 .footer-right { display: flex; flex-direction: column; align-items: center; gap: 0; }
 .footer-right img { height: 76px; width: 76px; object-fit: contain; filter: brightness(1.1); background: transparent; }
 .footer-logos img { height: 76px; width: auto; object-fit: contain; filter: brightness(1.1); background: transparent; }
-.footer-brand .brand-mark{border:1px solid rgba(229,215,186,.65);flex:0 0 76px;height:76px;overflow:hidden;padding:6px;border-radius:50%;width:76px}
-.footer-brand .brand-mark img{display:block;height:100%;object-fit:contain;object-position:center;width:100%}
+.footer-brand .brand-mark{background:transparent;border:0;flex:0 0 76px;height:76px;overflow:visible;padding:0;border-radius:0;width:76px}
+.footer-brand .brand-mark:after{display:none}
+.footer-brand .brand-mark img{background:transparent;border-radius:0;display:block;height:100%;inset:auto;object-fit:contain;object-position:center;position:relative;width:100%;z-index:auto}
 .footer-links a{color:var(--gold-pale)}
 @media(max-width:700px){.main-nav{box-shadow:0 8px 15px rgba(16,47,87,.12)}.hero{min-height:650px}.hero:before{inset:10px}.hero-content{padding:100px 24px 75px}.hero-stamp{bottom:22px}.profile-bar{display:block}.profile-bar-title{font-size:8px;gap:4px;margin-bottom:14px}.profile-bar-title strong{font-size:11px}.profile-highlights{margin-bottom:8px}.section{padding-top:58px;padding-bottom:58px}.section-label{margin-bottom:36px}.events-list{margin-top:40px}h1{font-size:clamp(36px,10vw,46px)}h2{font-size:clamp(29px,8vw,36px)}}
 
