@@ -45,10 +45,10 @@ h1 em,h2 em{color:var(--red)}
 .who-points h3{color:var(--ink);font-family:var(--serif);font-size:17px}
 .who-points p{font-size:17px;line-height:1.45;margin:5px 0 0}
 .profile-bar{align-items:center;background:var(--ink);color:var(--paper);display:grid;gap:18px;grid-template-columns:auto 1fr auto;padding:20px clamp(22px,11vw,170px)}
-.profile-bar-title{align-items:center;display:flex;flex-wrap:nowrap;font-size:9px;gap:7px;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}
-.profile-bar-title strong{color:var(--gold-pale);font-family:var(--serif);font-size:12px;letter-spacing:0;text-transform:none}
-.profile-dot{background:var(--gold);border-radius:50%;height:7px;width:7px}
-.imperial-flag{border:1px solid var(--gold);height:28px;object-fit:cover;width:45px}
+.profile-bar-title{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;font-size:9px;letter-spacing:.14em;text-transform:uppercase;line-height:1}
+.profile-bar-brand{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;flex:0 0 auto;line-height:1}
+.profile-bar-brand .imperial-flag{display:block;width:auto;height:24px;flex:0 0 auto;margin:0;object-fit:contain}
+.profile-bar-title strong{color:var(--gold-pale);font-family:var(--serif);font-size:12px;letter-spacing:0;text-transform:none;line-height:1}
 .profile-highlights{display:flex;flex-wrap:nowrap;gap:8px 18px;justify-content:center;min-width:0;overflow-x:auto;scrollbar-width:none}
 .profile-highlights::-webkit-scrollbar{display:none}
 .profile-highlights span{border:0;color:var(--gold-pale);font-size:10px;padding-left:0;white-space:nowrap}
@@ -151,7 +151,7 @@ img{max-width:100%;height:auto}.sr-only{clip:rect(0 0 0 0);clip-path:inset(50%);
   .hero-actions{align-items:flex-start;flex-direction:column;gap:20px}
   .hero-stamp{bottom:18px;left:24px;right:auto}
   .profile-bar{padding:20px 24px}
-  .profile-bar-title{align-items:flex-start;flex-wrap:wrap;white-space:normal}
+  .profile-bar-title{align-items:center;flex-wrap:wrap;white-space:normal;gap:8px 10px}
   .profile-highlights{gap:8px 12px;justify-content:flex-start;-webkit-overflow-scrolling:touch}
   .section{padding:58px 24px}
   .timeline-heading,.branches-heading{gap:0}
